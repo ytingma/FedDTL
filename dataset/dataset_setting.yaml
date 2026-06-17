@@ -1,0 +1,63 @@
+datasets_IID:
+  CIFAR10:
+    acc_threshold: 0.001
+    patience: 2
+  OxfordPet:
+    acc_threshold: 0.009
+    patience: 2
+  Flower102:
+    acc_threshold: 0.003
+    patience: 2
+  CIFAR100:
+    acc_threshold: 0.009
+    patience: 2
+  Tiny_ImageNet:
+    acc_threshold: 0.009
+    patience: 2
+  EuroSAT:
+    acc_threshold: 0.003
+    patience: 2
+  Food101:
+    acc_threshold: 0.009
+    patience: 2
+  Caltech101:
+    acc_threshold: 0.003
+    patience: 2
+  Caltech256:
+    acc_threshold: 0.003
+    patience: 2
+  Office_Caltech10:
+    acc_threshold: 0.003
+    patience: 2
+  DomainNet:
+    acc_threshold: 0.005 # 0.003
+    patience: 2
+
+datasets_Non-IID:
+  CIFAR10:
+    acc_threshold: 0.001
+    patience: 5
+  OxfordPet:
+    acc_threshold: 0.003
+    patience: 2
+  Flower102:
+    acc_threshold: 0.003
+    patience: 2
+  CIFAR100:
+    acc_threshold: 0.003
+    patience: 2
+  Tiny_ImageNet:
+    acc_threshold: 0.003
+    patience: 2
+  EuroSAT:
+    acc_threshold: 0.003
+    patience: 5
+  Food101:
+    acc_threshold: 0.003
+    patience: 2
+  Caltech101:
+    acc_threshold: 0.003
+    patience: 2
+  Caltech256:
+    acc_threshold: 0.003
+    patience: 2
